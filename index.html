@@ -3,46 +3,308 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
+<title>WE’VE — Actually know your friends, and feel known</title>
+<meta name="description" content="WE’VE is like a guided group chat for close friends: it asks your group one meaningful question at a time. Super simple, always free, totally private.">
+<link rel="canonical" href="https://www.weve.us/">
 <meta name="theme-color" content="#FBF9F8">
-<title>WE'VE — hero animation preview</title>
-<link rel="preload" href="assets/fonts/InstrumentSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WE’VE">
+<meta property="og:url" content="https://www.weve.us/">
+<meta property="og:title" content="WE’VE — Actually know your friends, and feel known">
+<meta property="og:description" content="Like a guided group chat, WE’VE asks your group one meaningful question at a time.">
+<meta property="og:image" content="https://www.weve.us/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="WE’VE: Actually know your friends, and feel known. A phone showing friend groups beside a painting of friends talking.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="WE’VE — Actually know your friends, and feel known">
+<meta name="twitter:description" content="Like a guided group chat, WE’VE asks your group one meaningful question at a time.">
+<meta name="twitter:image" content="https://www.weve.us/assets/og-image.jpg">
+
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Fahkwang:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/hero-friends.webp" imagesrcset="assets/img/hero-friends.webp 1x, assets/img/hero-friends@2x.webp 2x" media="(min-width: 901px)">
+<script>document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="assets/phone/phone.css">
-<style>
-  html, body { margin: 0; background: #FBF9F8; color: #1B1D27; font-family: "Instrument Sans", system-ui, sans-serif; }
-  main { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 24px; padding: 32px 16px; box-sizing: border-box; }
-  .slot { width: min(320px, 78vw); }
-  .dev { display: flex; align-items: center; gap: 10px; font-size: 13px; color: #5F6167; }
-  .dev button { font: inherit; color: #1B1D27; background: #fff; border: 1px solid #E8E8E9; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
-  .dev button:focus-visible { outline: 2px solid #363F2D; outline-offset: 2px; }
-  .dev output { min-width: 5.5em; }
-</style>
+<link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-<main>
-  <!-- Preview page only. The landing page will reuse the block below as-is. -->
-  <div class="slot">
-    <div class="wv-phone" data-wv-phone></div>
-    <p class="wv-sr-only">A phone showing the WE'VE app: a friend group opens, a friend's answer to the day's question appears, and a new answer is typed and shared.</p>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="nav__inner wrap">
+    <a class="nav__logo" href="/" aria-label="WE’VE home">
+      <img src="assets/icons/logo.svg" alt="WE’VE" width="160" height="51">
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#why">Why?</a>
+      <a href="#about">About</a>
+      <a href="#how">How It Works</a>
+    </nav>
+    <a class="btn-primary" href="#get-the-app">Get the app <span aria-hidden="true">→</span></a>
   </div>
-  <div class="dev" data-dev>
-    <button type="button" data-act="toggle">Pause</button>
-    <button type="button" data-act="restart">Restart</button>
-    <output aria-live="off"></output>
-  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__row wrap">
+      <div class="hero__copy">
+        <h1 class="t-hero reveal">Actually know your friends, and feel known.</h1>
+        <p class="t-lead hero__lead reveal">Like a guided group chat, WE’VE asks your group one meaningful question at a time.</p>
+        <div class="hero__cta reveal">
+          <!-- FPO: App Store link goes here at launch -->
+          <a class="badge" href="#" data-fpo aria-label="Download WE’VE on the App Store">
+            <img src="assets/icons/apple.svg" alt="" width="26" height="26">
+            <span><small>Download on the</small><b>App Store</b></span>
+          </a>
+          <p class="hero__note">Super simple. <br class="d-only">Always free. <br class="d-only">Totally private.</p>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <figure class="hero__photo">
+          <picture>
+            <source media="(max-width: 900px)" srcset="assets/img/hero-friends-m.webp 1x, assets/img/hero-friends-m@2x.webp 2x" width="350" height="440">
+            <img src="assets/img/hero-friends.webp" srcset="assets/img/hero-friends.webp 1x, assets/img/hero-friends@2x.webp 2x" width="556" height="503"
+                 alt="Painting of three friends standing close together, laughing and talking in warm afternoon light." fetchpriority="high">
+          </picture>
+          <figcaption class="hero__scribble" aria-hidden="true">Skip the polite answer: how are you actually doing today?</figcaption>
+        </figure>
+        <div class="hero__phone">
+          <div class="wv-phone" data-wv-phone></div>
+          <p class="sr-only">A phone showing the WE’VE app: a friend group opens, a friend’s answer to the day’s question appears, and a new answer is typed and shared.</p>
+        </div>
+        <p class="hero__nots">no feeds <i>•</i> no followers <i>•</i> no likes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEM -->
+  <section class="problem" id="why">
+    <div class="wrap">
+      <header class="problem__head reveal">
+        <h2 class="t-h2">Most of us aren’t short on friends.</h2>
+        <p class="t-lead problem__sub">We’re short on the conversations that make us feel <strong>seen &amp; known</strong>.</p>
+      </header>
+      <div class="problem__card reveal">
+        <picture class="problem__art">
+          <source media="(max-width: 900px)" srcset="assets/img/problem-art-m.webp 1x, assets/img/problem-art-m@2x.webp 2x" width="340" height="181">
+          <img src="assets/img/problem-art.webp" width="464" height="416" loading="lazy"
+               alt="Painted close-up of friends’ faces pressed together in bold ochre, green and orange.">
+        </picture>
+        <div class="problem__list">
+          <div class="problem__item">
+            <h3 class="t-h3">The group chat is basically all <b>logistics</b>.</h3>
+            <p class="t-body">Plans, links, and thumbs-ups. Rarely “how are you, really?”</p>
+          </div>
+          <div class="problem__item">
+            <h3 class="t-h3">Catching up, <b>twice</b> a year.</h3>
+            <p class="t-body">You love these people. But every time, it feels like starting over.</p>
+          </div>
+          <div class="problem__item">
+            <h3 class="t-h3">Carrying most of the hard seasons <b>alone</b>.</h3>
+            <p class="t-body">When life gets heavy, it’s hard to know who to call — or how to begin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE OVER ABSTRACT -->
+  <section class="weavy" aria-label="What a WE’VE user said">
+    <picture>
+      <img class="weavy__bg" src="assets/img/weavy.webp" srcset="assets/img/weavy.webp 1440w, assets/img/weavy@2x.webp 2016w" sizes="100vw" width="1440" height="960" loading="lazy" alt="">
+    </picture>
+    <figure class="weavy__card reveal">
+      <blockquote class="t-quote">“I love how the questions create space for learning more about each other. I’ve known these friends for years but have never heard some of these stories.”</blockquote>
+      <figcaption class="t-label">— WE’VE user</figcaption>
+    </figure>
+  </section>
+
+  <!-- WHY I BUILT WE'VE -->
+  <section class="why" id="about">
+    <div class="why__row wrap">
+      <div class="why__copy">
+        <p class="t-label why__eyebrow reveal">Why I built WE’VE</p>
+        <img class="why__avatar reveal" src="assets/img/founder.webp" srcset="assets/img/founder.webp 1x, assets/img/founder@2x.webp 2x" width="84" height="84" loading="lazy" alt="Portrait of the founder of WE’VE, smiling outdoors.">
+        <div class="why__intro reveal">
+          <h2 class="t-h2">Friendship is how we make it through.</h2>
+          <p class="t-body-l">My husband and I used an app to connect as a couple. I asked: Why isn’t there something like this for friends?</p>
+        </div>
+        <p class="why__close reveal">WE’VE is for the friends <b>you already have</b>. Stop catching up and start keeping up, and when life gets hard, you’re not facing it alone.</p>
+      </div>
+      <aside class="why__stat reveal" aria-label="Loneliness statistic">
+        <p class="t-display why__num">1 in 2</p>
+        <p class="t-body why__statbody">U.S. adults report feeling lonely. Deep, steady friendship is one of the strongest antidotes we have.</p>
+        <p class="t-caption why__src">U.S. Surgeon General’s Advisory, 2023</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <header class="how__head reveal">
+        <img src="assets/icons/mark-howitworks.svg" alt="" width="45" height="52">
+        <h2 class="t-h2">How It Works</h2>
+      </header>
+      <ol class="how__steps">
+        <li class="step reveal">
+          <div class="step__text">
+            <span class="step__num">01</span>
+            <h3 class="t-title">Gather your people</h3>
+            <p class="t-body">Start a private group with friends you want to get closer to. Invite them with a link.</p>
+          </div>
+          <div class="frag frag--welcome" aria-hidden="true">
+            <p class="frag__welcome">Welcome in!</p>
+            <p class="frag__group">Sunday Supper Club</p>
+            <div class="frag__members">
+              <p>In your group</p>
+              <ul><li>Jordan</li><li>Maya</li><li>Jules</li></ul>
+            </div>
+            <p class="frag__waiting">There’s a question waiting.</p>
+            <span class="frag__btn">Take me to it</span>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step__text">
+            <span class="step__num">02</span>
+            <h3 class="t-title">Answer one good question</h3>
+            <p class="t-body">Thoughtful prompts arrive on a rhythm you choose, at the depth your group is ready for.</p>
+          </div>
+          <div class="frag" aria-hidden="true">
+            <div class="prompt">
+              <div class="prompt__top"><span>01/07</span><span class="stack"><img src="assets/img/av-1.webp" srcset="assets/img/av-1@2x.webp 2x" width="20" height="20" alt=""><img src="assets/img/av-2.webp" srcset="assets/img/av-2@2x.webp 2x" width="20" height="20" alt=""></span></div>
+              <p class="prompt__q">What song instantly takes you back to high school?</p>
+              <p class="prompt__eg">Example: The one that was always on in my best friend’s car.</p>
+              <div class="composer">
+                <div class="composer__field">Hey Ya! Windows down on the way to school. I still know every word.<span class="caret"></span></div>
+                <div class="composer__foot"><span>67/2000 characters</span><span class="composer__submit">Submit</span></div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step__text">
+            <span class="step__num">03</span>
+            <h3 class="t-title">Go deeper together</h3>
+            <p class="t-body">Read, reply, and remember what matters. Then carry the conversation into real life.</p>
+          </div>
+          <div class="frag" aria-hidden="true">
+            <div class="prompt">
+              <div class="prompt__top"><span>01/14</span><span class="stack"><img src="assets/img/av-1.webp" srcset="assets/img/av-1@2x.webp 2x" width="20" height="20" alt=""><img src="assets/img/av-2.webp" srcset="assets/img/av-2@2x.webp 2x" width="20" height="20" alt=""></span></div>
+              <p class="prompt__q">What’s a lesson you learned the hard way as a kid?</p>
+              <p class="prompt__eg">Example: Being right isn’t the same as being kind.</p>
+              <div class="resp">
+                <div class="resp__meta"><img src="assets/img/av-maya.webp" srcset="assets/img/av-maya@2x.webp 2x" width="26" height="26" alt=""><b>Maya</b><time>17h ago</time></div>
+                <p>That saying sorry first isn’t losing.</p>
+                <span class="resp__reply"><img src="assets/icons/reply.svg" alt="" width="12" height="12">Reply</span>
+              </div>
+              <div class="resp resp--nested">
+                <div class="resp__meta"><img src="assets/img/av-jordan.webp" srcset="assets/img/av-jordan@2x.webp 2x" width="26" height="26" alt=""><b>Jordan</b><time>2h ago</time></div>
+                <p>I needed to hear that today.</p>
+                <span class="resp__reply"><img src="assets/icons/reply.svg" alt="" width="12" height="12">Reply</span>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+      <div class="how__cta reveal">
+        <!-- FPO: App Store link goes here at launch -->
+        <a class="badge" href="#" data-fpo aria-label="Download WE’VE on the App Store">
+          <img src="assets/icons/apple.svg" alt="" width="26" height="26">
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATION -->
+  <section class="transform">
+    <img class="transform__mark" src="assets/icons/mark-large.svg" alt="" width="490" height="549">
+    <div class="transform__row wrap">
+      <div class="transform__head reveal">
+        <h2 class="t-display">Seen. Held.<br>Cared for.</h2>
+        <p class="t-body-l">Deeper friendship doesn’t make life’s challenges smaller. It means you don’t walk through them alone.</p>
+      </div>
+      <ul class="transform__list">
+        <li class="reveal"><span>Catching up twice a year →</span><b>Keeping up every week</b></li>
+        <li class="reveal"><span>Small talk →</span><b>Real conversations</b></li>
+        <li class="reveal"><span>Wondering who’d show up →</span><b>Knowing who has your back</b></li>
+        <li class="reveal"><span>Carrying it alone →</span><b>Carried together</b></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="stories" aria-label="What another WE’VE user said">
+    <figure class="stories__quote wrap reveal">
+      <blockquote class="t-quote">I like the banter of group text threads. This fulfills that... But I can also see it getting deeper without the awkwardness of it feeling forced</blockquote>
+      <figcaption class="t-label">— WE’VE user</figcaption>
+    </figure>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final" id="get-the-app">
+    <div class="final__photo">
+      <img src="assets/img/porch.webp" srcset="assets/img/porch.webp 720w, assets/img/porch@2x.webp 1440w" sizes="(max-width: 900px) 100vw, 50vw" width="720" height="501" loading="lazy"
+           alt="Painting of three friends with arms around each other, one laughing with her head thrown back.">
+    </div>
+    <div class="final__panel">
+      <div class="final__card reveal">
+        <img src="assets/icons/mark.svg" alt="" width="44" height="49">
+        <h2 class="t-h2">Bring your people.</h2>
+        <p class="t-body">Set it up in minutes. Invite a few friends, answer one good question, and see where it goes.</p>
+        <!-- FPO: App Store link goes here at launch -->
+        <a class="badge" href="#" data-fpo aria-label="Download WE’VE on the App Store">
+          <img src="assets/icons/apple.svg" alt="" width="26" height="26">
+          <span><small>Download on the</small><b>App Store</b></span>
+        </a>
+        <p class="final__free">Always free for friends.</p>
+      </div>
+    </div>
+  </section>
 </main>
-<script src="assets/phone/phone.js"></script>
-<script>
-  (function () {
-    var phone = WevePhone.mount(document.querySelector("[data-wv-phone]"));
-    var dev = document.querySelector("[data-dev]"), out = dev.querySelector("output"), tog = dev.querySelector('[data-act="toggle"]');
-    out.textContent = phone.step; phone.onStep(function (s) { out.textContent = s; });
-    dev.addEventListener("click", function (e) {
-      var act = e.target.getAttribute && e.target.getAttribute("data-act");
-      if (act === "restart") { phone.restart(); tog.textContent = "Pause"; }
-      if (act === "toggle") { if (phone.paused) phone.play(); else phone.pause(); tog.textContent = phone.paused ? "Play" : "Pause"; }
-    });
-  })();
-</script>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="assets/icons/logo.svg" alt="WE’VE" width="160" height="51">
+        <p>Seen. Held. Cared for.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <p class="t-label">Follow along</p>
+          <!-- FPO: social URLs -->
+          <a href="#" data-fpo>Instagram</a>
+          <a href="#" data-fpo>Substack</a>
+        </div>
+        <div>
+          <p class="t-label">WE’VE</p>
+          <a href="#get-the-app">Get the app</a>
+          <a href="#" data-fpo>Privacy</a>
+          <a href="#" data-fpo>Terms</a>
+          <a href="#" data-fpo>Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 WE’VE. All rights reserved.</p>
+      <p>Made with care for the friends you already have.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/phone/phone.js" defer></script>
+<script src="assets/main.js" defer></script>
 </body>
 </html>

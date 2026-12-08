@@ -2,21 +2,6 @@
    Designed at 393x852 (screen) inside a 425x884 stage; phone.js scales the
    stage to whatever width the .wv-phone container is given. */
 
-@font-face {
-  font-family: "Instrument Sans";
-  src: url("../fonts/InstrumentSans-Variable.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "Instrument Sans";
-  src: url("../fonts/InstrumentSans-Italic-Variable.woff2") format("woff2");
-  font-weight: 400 700;
-  font-style: italic;
-  font-display: swap;
-}
-
 .wv-phone {
   --grove: #363f2d;
   --salt: #fbf9f8;
