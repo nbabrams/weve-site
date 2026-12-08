@@ -124,7 +124,7 @@ a { color: inherit; }
 .badge:hover { transform: translateY(-2px); box-shadow: 0 10px 24px -10px rgba(27, 29, 39, .45); }
 
 /* ---------- nav ---------- */
-.nav { background: var(--surface-glass-grove); border-bottom: 1px solid #ebecea; }
+.nav { background: var(--color-salt); border-bottom: 1px solid #ebecea; }
 .nav__inner { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding-top: var(--space-32); padding-bottom: var(--space-24); }
 .nav__logo img { width: 160px; height: auto; }
 .nav__links { display: flex; gap: var(--space-24); }
