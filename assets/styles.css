@@ -167,7 +167,7 @@ a { color: inherit; }
 .problem__item .t-body { color: var(--color-body-soft); }
 
 /* ---------- weavy quote ---------- */
-.weavy { position: relative; padding: var(--space-120) var(--gutter); display: grid; place-items: center; overflow: hidden; }
+.weavy { position: relative; padding: var(--space-96) var(--gutter); display: grid; place-items: center; overflow: hidden; }
 .weavy__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .weavy__card { position: relative; width: min(680px, 100%); background: var(--color-salt-glass); border-radius: var(--radius-16); padding: var(--space-40) var(--space-48); display: grid; gap: var(--space-24); }
 .weavy__card figcaption { color: var(--color-text-muted); }
@@ -328,7 +328,7 @@ a { color: inherit; }
   .problem__art img { aspect-ratio: 340 / 181; height: auto; }
   .problem__list { padding: var(--space-24) var(--space-24) var(--space-32); gap: 0; text-align: center; }
 
-  .weavy { padding: var(--space-80) 32px; }
+  .weavy { padding: var(--space-64) 32px; }
   .weavy__card { padding: var(--space-24); gap: var(--space-16); max-width: 560px; }
 
   .why { padding: var(--space-32) 0 var(--space-80); }
