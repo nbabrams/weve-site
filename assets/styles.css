@@ -331,7 +331,7 @@ a { color: inherit; }
   .weavy { padding: var(--space-64) 32px; }
   .weavy__card { padding: var(--space-24); gap: var(--space-16); max-width: 560px; }
 
-  .why { padding: var(--space-32) 0 var(--space-80); }
+  .why { padding: 72px 0 var(--space-56); }
   .why__row { flex-direction: column; align-items: stretch; gap: var(--space-16); }
   .why__copy { display: contents; }
   .why__eyebrow, .why__avatar, .why__intro, .why__close { text-align: center; align-self: center; }
@@ -339,7 +339,7 @@ a { color: inherit; }
   .why__num { line-height: 46px; }
   .why__stat { order: 4; flex: none; padding: var(--space-32) var(--space-16); gap: var(--space-8); }
   .why__statbody { max-width: 268px; }
-  .why__close { order: 5; padding-bottom: var(--space-16); border-bottom: 1px solid var(--color-border); font-size: 18px; }
+  .why__close { order: 5; font-size: 18px; }
   .why__close b { font-size: 18px; line-height: 28px; }
 
   .how { padding: var(--space-80) 0; }
