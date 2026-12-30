@@ -23,10 +23,5 @@
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
   items.forEach(function (el) { io.observe(el); });
 
-  // FPO links: keep them from jumping to the top of the page
-  document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest("a[data-fpo]");
-    if (a && a.getAttribute("href") === "#") e.preventDefault();
-  });
   root.classList.add("js");
 })();
