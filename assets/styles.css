@@ -184,7 +184,7 @@ a { color: inherit; }
 .why__close b { font-weight: 600; font-size: 20px; line-height: 32px; }
 .why__stat { flex: 0 0 500px; background: var(--surface-glass-grove); border-radius: var(--radius-8); padding: var(--space-56) var(--space-40); display: flex; flex-direction: column; align-items: center; gap: var(--space-16); text-align: center; }
 .why__num { color: var(--color-gold); white-space: nowrap; }
-.why__statbody { color: var(--color-gold); }
+.why__statbody { color: var(--color-gold); text-wrap: balance; }
 .why__src { color: var(--color-body-soft); }
 
 /* ---------- how it works ---------- */
